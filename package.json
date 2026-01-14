@@ -54,7 +54,7 @@
     "metro-react-native-babel-preset": "^0.53.1",
     "prop-types": "^15.7.2",
     "react": "16.8.3",
-    "react-native": "0.59.3"
+    "react-native": "0.69.12"
   },
   "rnpm": {
     "android": {
